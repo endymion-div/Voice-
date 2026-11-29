@@ -1,0 +1,6 @@
+{
+  "name": "India Runs on Voice",
+  "description": "Voice-first digital workflows for India across civic services, healthcare, education, small business, and everyday access.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
